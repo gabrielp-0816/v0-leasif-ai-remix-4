@@ -2,6 +2,7 @@
 
 import { Button } from "@/components/ui/button"
 import Image from "next/image"
+import Link from "next/link"
 
 interface SplashScreenProps {
   onSelectRole: (role: "tenant" | "landlord") => void
@@ -47,6 +48,15 @@ export function SplashScreen({ onSelectRole }: SplashScreenProps) {
           >
             Landlord Login / Signup
           </Button>
+        </div>
+
+        <div className="pt-4">
+          <Link
+            href="/about"
+            className="text-sm text-gray-600 hover:text-primary hover:underline underline-offset-4 transition-colors"
+          >
+            About Us
+          </Link>
         </div>
       </div>
     </div>
